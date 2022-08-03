@@ -116,7 +116,20 @@ Courses | Tag |
 
 **Task List**
 
-- [ ] : [6.0001 - Introduction to Computer Science and Programming in Python](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/syllabus/)
+- [X] : [6.0001 - Introduction to Computer Science and Programming in Python](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/syllabus/)
 - [ ] : [6.0002 - Introduction to Computational Thinking and Data Science](https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/pages/syllabus/)
 - [ ] : [9.00 - Introduction to Psychology](https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/)
 - [ ] : [9.01 - Neuroscience and Behaviour](https://ocw.mit.edu/courses/9-01-neuroscience-and-behavior-fall-2003/)
+- [ ] : [6.042J - Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+```mermaid
+graph TD;
+    6.001* --> 6.002;
+    6.001* --> 6.042J;
+    6.042J --> 9.00;
+    9.00 --> 9.01;
+    9.01 --> 9.40;
+
+```
