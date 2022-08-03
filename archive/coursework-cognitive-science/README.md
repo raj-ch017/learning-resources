@@ -45,7 +45,15 @@ This will serve as a blueprint to take courses according to the degree requireme
   
   ![image](https://user-images.githubusercontent.com/96816530/176788696-19d0d348-28eb-4e2f-ab30-d4fca2868b36.png)
 
-  *Information about Electives will be added later.*
+  Electives
+  
+  ![image](https://user-images.githubusercontent.com/96816530/182564951-4cb1d7bd-ef39-497e-81c7-a0e030c35b00.png)
+
+  * The courses that have been highlighted in yellow represent the ones that will be completed as the four course requirement for electives in accordance with the curriculum requirement.
+  * The courses that have been highlighted in orange represent the ones that will be completed irrespective of curriculum requirements.
+  
+  ![image](https://user-images.githubusercontent.com/96816530/182566914-7c67fb66-5464-4a4a-a5b4-8b5908fb22fa.png)
+
 
 
   
@@ -131,5 +139,7 @@ graph TD;
     6.042J --> 9.00;
     9.00 --> 9.01;
     9.01 --> 9.40;
+    6.002 --> 6.034;
+    
 
 ```
