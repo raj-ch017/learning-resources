@@ -16,30 +16,14 @@ The project will bring together two of my main interests:
   - Skills in computation to develop tools and methods that can be applied to a particular field
   - A formal knowledge base in Brain Science with introduction to areas of research in which computational skills and methods can be applied
   
-These skills are blended in this interdisciplinary degree [Computation and Cognition](http://catalog.mit.edu/degree-charts/computation-cognition-6-9/). This degree combines the departments of ***Electrical Engineering and Computer Science*** along with ***Brain and Cognitive Sciences***.
 
 However, I would like to have an emphasis that slightly leans toward [Brain and Cognitive Sciences](http://catalog.mit.edu/degree-charts/brain-cognitive-sciences-course-9/). 
 
 # Curriculum
-This will serve as a blueprint to take courses according to the degree requirements. 
+This will serve as a blueprint for taking courses according to the degree requirements. 
 
-  ## 1. Computation and Cognition
   
-  Introductory concepts
-  
-  ![image](https://user-images.githubusercontent.com/96816530/176785972-3806dc37-665e-48c6-9462-0f5c11486ce9.png)
-  
-  Subjects belonging to **Electrical Engineering and Computer Science**
-  
-  ![image](https://user-images.githubusercontent.com/96816530/176786733-fd75615d-b44d-483d-baeb-6b757f240918.png)
-  
-  Subjects belonging to **Brain and Cognitive Sciences**
-  
-  ![image](https://user-images.githubusercontent.com/96816530/176787158-e0bb30f4-ae8d-4d0e-af93-509674b991ac.png)
-  
-  *Information about Electives will be added later.*
-  
-  ## 2. Brain and Cognitive Sciences
+  ## 1. Brain and Cognitive Sciences
   
   Subject distribution
   
@@ -131,6 +115,7 @@ Courses | Tag |
 - [ ] : [6.042J - Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+* The ' * ' symbol alongside the course code is used to indicate completion of course *
 
 ```mermaid
 graph TD;
@@ -141,5 +126,28 @@ graph TD;
     9.01 --> 9.40;
     6.002 --> 6.034;
     
-
 ```
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Paperwork
+
+This section consists of certificates and Google Drive link for courses that have been completed. 
+
+## 1. [Introduction to Computer Science and Programming Using Python](https://www.edx.org/course/introduction-to-computer-science-and-programming-7?index=product&queryID=155b9c77f756a80e70818bcd77b7dfce&position=3)
+
+**About this course**: The goal is to provide students with a brief introduction to many topics so they will have an idea of what is possible when they need to think about how to use computation to accomplish some goal later in their career. That said, they are not "computation appreciation" courses. They are challenging and rigorous courses in which the students spend a lot of time and effort learning to bend the computer to their will. 
+
+![image](https://user-images.githubusercontent.com/96816530/183239869-bb135e2e-e0ac-477b-bbaa-f2d858400d92.png)
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Footnotes
+
+**Commentary on the progress of the project.**
+
+
+* Completed the first course of the project. Still a long way to go. Excited for the upcoming courses.[^note].
+
+[^note]:
+    date: 6th August 2022.  
+   
