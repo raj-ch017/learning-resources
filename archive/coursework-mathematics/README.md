@@ -184,3 +184,14 @@ Topics include:
  
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+# 6. Introduction to Calculus
+
+Course Link: [Introduction to Calculus](https://www.coursera.org/learn/introduction-to-calculus)
+
+Summary:
+
+The focus and themes of the Introduction to Calculus course address the most important foundations for applications of mathematics in science, engineering and commerce. The course emphasises the key ideas and historical motivation for calculus, while at the same time striking a balance between theory and application, leading to a mastery of key threshold concepts in foundational mathematics. 
+
+![image](https://user-images.githubusercontent.com/96816530/184476866-d7cc7aa3-3e89-49ba-bf20-d30c6ad3602c.png)
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
