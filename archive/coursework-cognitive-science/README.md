@@ -122,21 +122,29 @@ Courses | Tag |
 
 - [X] : [6.0001 - Introduction to Computer Science and Programming in Python](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/syllabus/)
 - [ ] : [6.0002 - Introduction to Computational Thinking and Data Science](https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/pages/syllabus/)
-- [ ] : [9.00 - Introduction to Psychology](https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/)
 - [ ] : [9.01 - Neuroscience and Behaviour](https://ocw.mit.edu/courses/9-01-neuroscience-and-behavior-fall-2003/)
-- [ ] : [6.042J - Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
+- [ ] : [8.01 - Classical Mechanics](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/)
+- [ ] : [18.01 - Single Variable Calculus](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/)
+- [ ] : [7.01 - Introductory Biology](https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/pages/syllabus/)
 
+
+  Longer Term
+- [ ] : [6.042J - Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
+- [ ] : [9.00 - Introduction to Psychology](https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/)
+- [ ] : [9.13 - Human Brain]
+- [ ] : [18.02 - Multivariable Calculus]
+- [ ] : [8.02 - Electricity and Magnetism]
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 * The ' * ' symbol alongside the course code is used to indicate completion of course *
 
 ```mermaid
 graph TD;
-    6.001* --> 6.002;
-    6.001* --> 6.042J;
-    6.042J --> 9.00;
-    9.00 --> 9.01;
-    9.01 --> 9.40;
-    6.002 --> 6.034;
+    6.001* --> 18.01;
+    8.01 --> 9.01
+    9.01 --> 9.13
+    9.13 --> 9.00
+    18.01 --> 7.01
+    7.01 --> 6.0002
     
 ```
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
