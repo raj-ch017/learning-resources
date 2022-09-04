@@ -195,3 +195,25 @@ The focus and themes of the Introduction to Calculus course address the most imp
 ![image](https://user-images.githubusercontent.com/96816530/184476866-d7cc7aa3-3e89-49ba-bf20-d30c6ad3602c.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Having gone through the introductory Calculus course, I am still curious in learning about the subtleties and the nitty-gritty details that give Calculus its shape and in turn, help shape the world around us. 
+
+Hence I am enrolling in this series, which is application-oriented, not just focused on drilling in formulas and applying them to traditional problems.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# 7. 18.01x - Single Variable Calculus
+
+Series Link: [18.01x](https://www.edx.org/xseries/mitx-18.01x-single-variable-calculus)
+
+Overview:
+
+In this series, you will learn the mathematical notation, physical meaning, and geometric interpretation of a variety of calculus concepts. Along with the fundamental computational skills required to solve these problems, you will also gain insight into real-world applications of these mathematical ideas.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Course 1: [Calculus 1A: Differentiation](https://www.edx.org/course/calculus-1a-differentiation)
+
+> But what is the derivative? You will learn its mathematical notation, physical meaning, geometric interpretation, and be able to move fluently between these representations of the derivative. You will discover how to differentiate any function you can think up, and develop a powerful intuition to be able to sketch the graph of many functions. You will make linear and quadratic approximations of functions to simplify computations and gain intuition for system behavior. You will learn to maximize and minimize functions to optimize properties like cost, efficiency, energy, and power.
+
+
+![image](https://user-images.githubusercontent.com/96816530/188303292-f7d816fd-8bb0-4dea-bc17-cba944daa673.png)
