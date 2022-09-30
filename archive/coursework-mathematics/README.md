@@ -19,36 +19,11 @@ Learning Mathematics is learning to speak the language of nature and it's workin
 
 This repository has been built to keep a track of coursework that I complete in Mathematics. The primary motivation is to keep learning and improving my mathematical skills, which in turn improves my intuition and ability to deal with abstraction.
 
-# Task List 
+<div id="header" align="center">
+  <img src="https://media.giphy.com/media/9Q5fSHyPKfrr2/giphy.gif" width="400"/>
+</div>
 
-This list defines the order that will be followed in building this repository. 
-
-- [ ] [Introduction to Mathematical Thinking](https://www.coursera.org/learn/mathematical-thinking) 
-- [ ] [Calculus 1A: Differentiation](https://www.edx.org/course/calculus-1a-differentiation) 
-- [ ] [Calculus 1B: Integration](https://www.edx.org/course/calculus-1b-integration)
-- [ ] [Calculus 1C: Coordinate Systems & Infinite Series](https://www.edx.org/course/calculus-1c-coordinate-systems-infinite-series)
-
-#
-```mermaid gantt
-gantt
-    dateFormat  YYYY-MM-DD
-    title       Tracking Progress of Task List
-    excludes    
-
-    section Tasks Completed
-    Algebra Specilization           :done,  des1, 2021-09-01,2021-09-24
-    Precalculus Specilization       :done,  des2, 2021-09-25,2021-10-15
-    Mathematical Thinking           :done,  des3, 2021-10-17,2021-11-01
-    Differential Calculus           :done,  des4, 2021-12-01,2022-01-31
-    
-    section Critical tasks
-    1A- Differentiation             :crit,active,  2022-06-17,2022-07-15
-    1B- Integration                   :crit, 2022-07-17,14d
-    
-    
-   
-```
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # 1. Mathematical Thinking in Computer Science
 
