@@ -1,4 +1,8 @@
-# **Project: Coursework Mathematics**
+<h1>
+<p align = "center">
+Project: Coursework Mathematics
+</p>
+</h1>
 
 This quote sums up the awe that Mathematics brings:
   > How can it be that mathematics, being after all a product of human thought independent of experience, is so admirably adapted to the objects of reality? - Albert Einstien
