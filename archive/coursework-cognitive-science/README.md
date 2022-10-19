@@ -1,4 +1,8 @@
-# **Project: Cognitive Science Coursework**
+<h1>
+<p align = "center">
+Project: Cognitive Science Coursework
+</p>
+</h1>
 
 ![image](https://user-images.githubusercontent.com/96816530/176765062-a3a157bd-ab05-49c6-a339-df8336e9bd60.png)
 
@@ -83,26 +87,21 @@ Courses | Prerequisites
 [9.40 - Introduction to Neural Computation](https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/pages/syllabus/) | Physics - 
 [9.07 - Statistics for Brain and Cognitive Science](https://ocw.mit.edu/courses/9-07-statistics-for-brain-and-cognitive-science-fall-2016/pages/syllabus/) | 
 
-#
-Courses | Tag | Prerequisites
-:-- | :--: | :--:
-[6.041 - Introduction to Probability](https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/pages/syllabus/) | `CC` | Multi-variable Calculus|
-[6.042 - Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/) | `CC` | Single-variable Calculus |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-#
-Courses | Tag | Prerequisites
-:-- | :--: | :--:
-[6.036 - Introduction to Machine Learning](https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/) | `CC` | none |
-[6.034 - Artifical Intelligence](https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/pages/syllabus/) | `CC` | Python |
-[6.006 - Introduction to Algorithms](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/) | `CC` | [6.0001](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/syllabus/) and [6.042](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/) |
-[6.002 - Circuits and Electronics](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/syllabus/) | `CC` | Physics - II and Differential Equations |
-
-## Course Resources
+<h2>
+<p align = 'center'>
+Course Resources
+<p align = 'center'>
 List containing resources from online learning platforms.
+</p>
+</h2>
+
 
 **Tags**
 `edx`
 `coursera`
+
 
 Courses | Tag |
 :-- | :--: |
@@ -115,26 +114,19 @@ Courses | Tag |
 [Bilingual Brain](https://www.coursera.org/learn/bilingual) | `coursera`
 [Visual Perception and Brain](https://www.coursera.org/learn/visual-perception) | `coursera`
 [Neurobiology of Sleep](https://www.coursera.org/learn/sleep) | `coursera`
+[Fundamentals of Neuroscience](https://www.edx.org/xseries/harvardx-fundamentals-of-neuroscience) | `edx`
+[Computational Neuroscience](https://www.edx.org/course/computational-neuroscience-neuronal-dynamics-of-co?index=product_value_experiment_a&queryID=469155ab901b370558a97b0f8e333c7f&position=17) | `edx`
+[Simulation Neuroscience](https://www.edx.org/course/simulation-neuroscience?index=product_value_experiment_a&queryID=469155ab901b370558a97b0f8e333c7f&position=20) | `edx`
+[Cellular Mechanisms of Brain Function](https://www.edx.org/course/cellular-mechanisms-of-brain-function?index=product_value_experiment_a&queryID=26858b0e896d8793bc90c3fe4b1fc0b1&position=19) | `edx`
+[Introduction to Psychological Research Methods](https://www.edx.org/course/introduction-to-psychological-research-methods?index=product_value_experiment_a&queryID=5a8cf3151ad4602404b19a0f13670c2c&position=13) | `edx`
+[Neuronal Dynamics](https://www.edx.org/course/neuronal-dynamics?index=product_value_experiment_a&queryID=5a8cf3151ad4602404b19a0f13670c2c&position=17) | `edx`
+[Simulating a Hippocampus Circuit](https://www.edx.org/course/simulating-a-hippocampus-microcircuit?index=product_value_experiment_a&queryID=110814a6dbb7d447a4ba16afc2299a9c&position=7) | `edx`
+[Introduction to Bioelectricity](https://www.edx.org/course/introduction-to-bioelectricity?index=product_value_experiment_a&queryID=110814a6dbb7d447a4ba16afc2299a9c&position=18) | `edx`
+[The Multi-Scale Brain](https://www.edx.org/course/the-multi-scale-brain?index=product_value_experiment_a&queryID=4b8d207a651e58671a8eb178b971a06c&position=1) | `edx`
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Task List**
-
-- [X] : [6.0001 - Introduction to Computer Science and Programming in Python](https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/pages/syllabus/)
-- [ ] : [6.0002 - Introduction to Computational Thinking and Data Science](https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/pages/syllabus/)
-- [ ] : [9.01 - Neuroscience and Behaviour](https://ocw.mit.edu/courses/9-01-neuroscience-and-behavior-fall-2003/)
-- [ ] : [8.01 - Classical Mechanics](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/)
-- [ ] : [18.01 - Single Variable Calculus](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/)
-- [ ] : [7.01 - Introductory Biology](https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/pages/syllabus/)
-
-
-  Longer Term
-- [ ] : [6.042J - Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
-- [ ] : [9.00 - Introduction to Psychology](https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/)
-- [ ] : [9.13 - Human Brain]
-- [ ] : [18.02 - Multivariable Calculus]
-- [ ] : [8.02 - Electricity and Magnetism]
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 * The ' * ' symbol alongside the course code is used to indicate completion of course *
 
 ```mermaid
