@@ -87,15 +87,15 @@ Courses | Prerequisites
 [9.40 - Introduction to Neural Computation](https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/pages/syllabus/) | Physics - 
 [9.07 - Statistics for Brain and Cognitive Science](https://ocw.mit.edu/courses/9-07-statistics-for-brain-and-cognitive-science-fall-2016/pages/syllabus/) | 
 
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-<h2>
+
+<h1>
 <p align = 'center'>
 Course Resources
 <p align = 'center'>
 List containing resources from online learning platforms.
 </p>
-</h2>
+</h1>
 
 
 **Tags**
@@ -125,7 +125,7 @@ Courses | Tag |
 [The Multi-Scale Brain](https://www.edx.org/course/the-multi-scale-brain?index=product_value_experiment_a&queryID=4b8d207a651e58671a8eb178b971a06c&position=1) | `edx`
 
 
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 * The ' * ' symbol alongside the course code is used to indicate completion of course *
 
@@ -139,9 +139,12 @@ graph TD;
     7.01 --> 6.0002
     
 ```
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Paperwork
+<h1>
+<p align = "center">
+ Paperwork
+ </p>
+</h1>
 
 This section consists of certificates and Google Drive link for courses that have been completed. 
 
@@ -151,7 +154,7 @@ This section consists of certificates and Google Drive link for courses that hav
 
 ![image](https://user-images.githubusercontent.com/96816530/183239869-bb135e2e-e0ac-477b-bbaa-f2d858400d92.png)
 
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 # Footnotes
 
