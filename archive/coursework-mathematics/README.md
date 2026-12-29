@@ -40,7 +40,7 @@ Topics include:
   * Invariants
   
 
-![image](https://user-images.githubusercontent.com/96816530/177520349-50ed139f-7325-4b81-a37d-76a95670a8aa.png)
+![image](../../images/177520349-50ed139f-7325-4b81-a37d-76a95670a8aa.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -69,7 +69,7 @@ The specilization provides introduction to the elementary algebraic concepts of 
   
     
 
-![image](https://user-images.githubusercontent.com/96816530/176493193-dca2ba79-1c6c-41bf-b814-0bb2a7673732.png)
+![image](../../images/176493193-dca2ba79-1c6c-41bf-b814-0bb2a7673732.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -100,7 +100,7 @@ This specialization involves introductory concepts of Precalculus which has been
   * Dimensional Analysis
   
 
-![image](https://user-images.githubusercontent.com/96816530/176964604-f755066b-4f0f-4606-96a8-98693e5d5275.png)
+![image](../../images/176964604-f755066b-4f0f-4606-96a8-98693e5d5275.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -140,7 +140,7 @@ This specialization provides an introduction to topics in single and multivariab
   * Lagrange Multiplier
 
 
-![image](https://user-images.githubusercontent.com/96816530/178725965-f6a667b6-224b-4934-95d7-c7a64b4aa2c9.png)
+![image](../../images/178725965-f6a667b6-224b-4934-95d7-c7a64b4aa2c9.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -159,7 +159,7 @@ Topics include:
   * Fundamental Theorem of Calculus
   * Indefinite Integral
   
- ![image](https://user-images.githubusercontent.com/96816530/178943404-518bdc93-19fd-485c-981a-66de4a9381d7.png)
+ ![image](../../images/178943404-518bdc93-19fd-485c-981a-66de4a9381d7.png)
  
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -171,7 +171,7 @@ Summary:
 
 The focus and themes of the Introduction to Calculus course address the most important foundations for applications of mathematics in science, engineering and commerce. The course emphasises the key ideas and historical motivation for calculus, while at the same time striking a balance between theory and application, leading to a mastery of key threshold concepts in foundational mathematics. 
 
-![image](https://user-images.githubusercontent.com/96816530/184476866-d7cc7aa3-3e89-49ba-bf20-d30c6ad3602c.png)
+![image](../../images/184476866-d7cc7aa3-3e89-49ba-bf20-d30c6ad3602c.png)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -195,4 +195,4 @@ Course 1: [Calculus 1A: Differentiation](https://www.edx.org/course/calculus-1a-
 > But what is the derivative? You will learn its mathematical notation, physical meaning, geometric interpretation, and be able to move fluently between these representations of the derivative. You will discover how to differentiate any function you can think up, and develop a powerful intuition to be able to sketch the graph of many functions. You will make linear and quadratic approximations of functions to simplify computations and gain intuition for system behavior. You will learn to maximize and minimize functions to optimize properties like cost, efficiency, energy, and power.
 
 
-![image](https://user-images.githubusercontent.com/96816530/188303292-f7d816fd-8bb0-4dea-bc17-cba944daa673.png)
+![image](../../images/188303292-f7d816fd-8bb0-4dea-bc17-cba944daa673.png)

@@ -34,7 +34,7 @@ The ideas were easily transferable to programming and helped to improve my progr
   **Documentation**
   
 <p align="center" width="100%">
-  <img width="80%" src="https://user-images.githubusercontent.com/96816530/177520349-50ed139f-7325-4b81-a37d-76a95670a8aa.png">
+  <img width="80%" src="../../../../images/177520349-50ed139f-7325-4b81-a37d-76a95670a8aa.png">
 </p>
 
 ---
@@ -74,7 +74,7 @@ The specilization provides introduction to the elementary algebraic concepts of 
   **Documentation**
 
 <p align="center" width="100%">
-  <img width="80%" src="https://user-images.githubusercontent.com/96816530/176493193-dca2ba79-1c6c-41bf-b814-0bb2a7673732.png">
+  <img width="80%" src="../../../../images/176493193-dca2ba79-1c6c-41bf-b814-0bb2a7673732.png">
 </p>
 
 ---
@@ -115,7 +115,7 @@ This specialization involves introductory concepts of Precalculus which has been
   **Documentation**
   
 <p align="center" width="100%">
-  <img width="80%" src="https://user-images.githubusercontent.com/96816530/176964604-f755066b-4f0f-4606-96a8-98693e5d5275.png">
+  <img width="80%" src="../../../../images/176964604-f755066b-4f0f-4606-96a8-98693e5d5275.png">
 </p>  
 
 ---
@@ -138,7 +138,7 @@ The focus and themes of the Introduction to Calculus course address the most imp
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="80%" src="https://user-images.githubusercontent.com/96816530/184476866-d7cc7aa3-3e89-49ba-bf20-d30c6ad3602c.png">
+  <img width="80%" src="../../../../images/184476866-d7cc7aa3-3e89-49ba-bf20-d30c6ad3602c.png">
 </p>
 
 ---
@@ -167,7 +167,7 @@ But what is the derivative? You will learn its mathematical notation, physical m
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="100%" src="https://user-images.githubusercontent.com/96816530/188303292-f7d816fd-8bb0-4dea-bc17-cba944daa673.png">
+  <img width="100%" src="../../../../images/188303292-f7d816fd-8bb0-4dea-bc17-cba944daa673.png">
 </p>  
 
 ---
@@ -188,7 +188,7 @@ Exploring integral mathematics to answer practical questions: How long should a 
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="100%" src="https://github.com/raj-ch017/academic-notebook/assets/96816530/0edd831d-2a30-49b4-ba18-42eb00843d49">
+  <img width="100%" src="../../../../images/0edd831d-2a30-49b4-ba18-42eb00843d49.png">
 </p>
 
 

@@ -38,7 +38,7 @@ The aim of the X-Series program is to give students an overview of various topic
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="100%" src="https://github.com/raj-ch017/academic-notebook/assets/96816530/5d9e8637-cb25-4286-92e7-5633207ff69e">
+  <img width="100%" src="../../../../images/5d9e8637-cb25-4286-92e7-5633207ff69e.png">
 </p>
 ---
 
@@ -71,7 +71,7 @@ This course covers the fundamentals of computer programming, including topics su
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="80%" src="https://user-images.githubusercontent.com/96816530/234969529-f1e9fa15-0289-42ca-897e-48547763fade.png">
+  <img width="80%" src="../../../../images/234969529-f1e9fa15-0289-42ca-897e-48547763fade.png">
 </p>
 
 
@@ -102,7 +102,7 @@ This course introduces computer programming using MATLAB, catering to beginners.
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="80%" src="https://github.com/raj-ch017/academic-notebook/assets/96816530/9581eab3-0aac-407b-8fa1-52181e5072b2">
+  <img width="80%" src="../../../../images/9581eab3-0aac-407b-8fa1-52181e5072b2.png">
 </p>
 
 ---
@@ -132,7 +132,7 @@ This brief course teaches the foundations of Python programming to write simple 
 
 
 <p align="center" width="100%">
-  <img width="80%" src="https://github.com/raj-ch017/academic-notebook/assets/96816530/82039fa1-ddd0-4e14-8936-f5e44695e478">
+  <img width="80%" src="../../../../images/82039fa1-ddd0-4e14-8936-f5e44695e478.png">
 </p>
 
 ---
@@ -164,7 +164,7 @@ The specialization is aimed towards individuals with no programming background w
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="80%" src="https://github.com/raj-ch017/academic-notebook/assets/96816530/f1375ca4-a197-4acd-be5d-e5fe5e5de45f">
+  <img width="80%" src="../../../../images/f1375ca4-a197-4acd-be5d-e5fe5e5de45f.png">
 </p>
 
 
@@ -198,7 +198,7 @@ In this four course specialization, the goal is to learn key programming concept
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="80%" src="https://github.com/raj-ch017/academic-notebook/assets/96816530/93c46493-4b65-4aac-ae3a-ac0751d29543">
+  <img width="80%" src="../../../../images/93c46493-4b65-4aac-ae3a-ac0751d29543.png">
 </p>
 
 
@@ -228,7 +228,7 @@ This course offers an introduction to statistics for learners who want to unders
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="80%" src="https://user-images.githubusercontent.com/96816530/234972496-e21c67fa-876a-4ed4-8d09-e37b9f5e9ba2.png">
+  <img width="80%" src="../../../../images/234972496-e21c67fa-876a-4ed4-8d09-e37b9f5e9ba2.png">
 </p>
 
 ---
@@ -252,7 +252,7 @@ This course acts as an intermediary between basic and advanced Python courses. W
 **Documentation**
 
 <p align="center" width="100%">
-   <img width="100%" src="https://github.com/raj-ch017/academic-notebook/assets/96816530/07127ad5-676f-42d3-98a8-81ae7f993f70">
+   <img width="100%" src="../../../../images/07127ad5-676f-42d3-98a8-81ae7f993f70.png">
 </p>
 
 ---

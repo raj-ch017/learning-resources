@@ -12,7 +12,7 @@ Cognitive Science Coursework
 {: .text-center}
 
 <p align="center" width="100%">
-    <img width="40%" src="https://user-images.githubusercontent.com/96816530/176765062-a3a157bd-ab05-49c6-a339-df8336e9bd60.png">
+    <img width="40%" src="../../../../images/176765062-a3a157bd-ab05-49c6-a339-df8336e9bd60.png">
 </p>
 
 
@@ -53,27 +53,27 @@ This will serve as a blueprint for taking courses according to the degree requir
 To be recommended for the degree of Bachelor of Science, students must have satisfactorily completed a program of study which includes the General Institute Requirements (GIRs) and the departmental program of the Course in which the degree is to be awarded.[^req]
  
 <p align="center" width="100%">
-  <img width="100%" src="https://user-images.githubusercontent.com/96816530/183283842-04736c5a-a08d-4bbb-85a4-52c47eb0879a.png">
+  <img width="100%" src="../../../../images/183283842-04736c5a-a08d-4bbb-85a4-52c47eb0879a.png">
 </p>  
 
   
   **Department Subject Distribution**
 
 <p align="center" width="100%">
-  <img width="100%" src="https://user-images.githubusercontent.com/96816530/176788696-19d0d348-28eb-4e2f-ab30-d4fca2868b36.png">
+  <img width="100%" src="../../../../images/176788696-19d0d348-28eb-4e2f-ab30-d4fca2868b36.png">
 </p>  
 
   **Electives**
   
 <p align="center" width="100%">
-  <img width="100%" src="https://user-images.githubusercontent.com/96816530/182564951-4cb1d7bd-ef39-497e-81c7-a0e030c35b00.png">
+  <img width="100%" src="../../../../images/182564951-4cb1d7bd-ef39-497e-81c7-a0e030c35b00.png">
 </p>  
 
   * The courses that have been highlighted in yellow represent the ones that will be completed as the four course requirement for electives in accordance with the curriculum requirement.
   * The courses that have been highlighted in orange represent the ones that will be completed irrespective of curriculum requirements.
 
 <p align="center" width="100%">
-  <img width="100%" src="https://user-images.githubusercontent.com/96816530/182566914-7c67fb66-5464-4a4a-a5b4-8b5908fb22fa.png">
+  <img width="100%" src="../../../../images/182566914-7c67fb66-5464-4a4a-a5b4-8b5908fb22fa.png">
 </p>  
 
 

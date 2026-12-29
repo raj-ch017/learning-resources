@@ -27,7 +27,7 @@ This course will introduce learners to the fundamentals of neuroscience and the 
 **Documentation**
 
 <p align="center" width="100%">
-  <img width="100%" src="https://github.com/raj-ch017/academic-notebook/assets/96816530/e3959d38-b15e-4181-95f6-998f252d908e">
+  <img width="100%" src="../../../../images/e3959d38-b15e-4181-95f6-998f252d908e.png">
 </p>
 
 ---
@@ -48,5 +48,5 @@ The `Dynamical Systems` module introduces the use of dynamical systems to create
 **Documentation**
 
 <p align="center" width="100%">
-  <img width = "100%" src="https://github.com/raj-ch017/academic-notebook/assets/96816530/a1391411-2b3c-4bb5-abbf-3fa6712edf61">
+  <img width = "100%" src="../../../../images/a1391411-2b3c-4bb5-abbf-3fa6712edf61.png">
 </p>

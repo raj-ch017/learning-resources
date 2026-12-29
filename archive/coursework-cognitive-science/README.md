@@ -4,7 +4,7 @@ Project: Cognitive Science Coursework
 </p>
 </h1>
 
-![image](https://user-images.githubusercontent.com/96816530/176765062-a3a157bd-ab05-49c6-a339-df8336e9bd60.png)
+![image](../../images/176765062-a3a157bd-ab05-49c6-a339-df8336e9bd60.png)
 
 
 [MIT OpenCourseWare](https://ocw.mit.edu/) is a free and open collection of material from thousands of MIT courses, covering the entire MIT curriculum.
@@ -33,21 +33,21 @@ This will serve as a blueprint for taking courses according to the degree requir
   
  To be recommended for the degree of Bachelor of Science, students must have satisfactorily completed a program of study which includes the General Institute Requirements (GIRs) and the departmental program of the Course in which the degree is to be awarded.[^req]
  
- ![image](https://user-images.githubusercontent.com/96816530/183283842-04736c5a-a08d-4bbb-85a4-52c47eb0879a.png)
+ ![image](../../images/183283842-04736c5a-a08d-4bbb-85a4-52c47eb0879a.png)
 
   
   **Department Subject Distribution**
   
-  ![image](https://user-images.githubusercontent.com/96816530/176788696-19d0d348-28eb-4e2f-ab30-d4fca2868b36.png)
+  ![image](../../images/176788696-19d0d348-28eb-4e2f-ab30-d4fca2868b36.png)
 
   **Electives**
   
-  ![image](https://user-images.githubusercontent.com/96816530/182564951-4cb1d7bd-ef39-497e-81c7-a0e030c35b00.png)
+  ![image](../../images/182564951-4cb1d7bd-ef39-497e-81c7-a0e030c35b00.png)
 
   * The courses that have been highlighted in yellow represent the ones that will be completed as the four course requirement for electives in accordance with the curriculum requirement.
   * The courses that have been highlighted in orange represent the ones that will be completed irrespective of curriculum requirements.
   
-  ![image](https://user-images.githubusercontent.com/96816530/182566914-7c67fb66-5464-4a4a-a5b4-8b5908fb22fa.png)
+  ![image](../../images/182566914-7c67fb66-5464-4a4a-a5b4-8b5908fb22fa.png)
 
 
 
@@ -152,7 +152,7 @@ This section consists of certificates and Google Drive link for courses that hav
 
 **About this course**: The goal is to provide students with a brief introduction to many topics so they will have an idea of what is possible when they need to think about how to use computation to accomplish some goal later in their career. That said, they are not "computation appreciation" courses. They are challenging and rigorous courses in which the students spend a lot of time and effort learning to bend the computer to their will. 
 
-![image](https://user-images.githubusercontent.com/96816530/183239869-bb135e2e-e0ac-477b-bbaa-f2d858400d92.png)
+![image](../../images/183239869-bb135e2e-e0ac-477b-bbaa-f2d858400d92.png)
 
 
 
